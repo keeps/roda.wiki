@@ -2,13 +2,13 @@ This page is a placeholder for the developer guide, that is currently under cons
 
 This guide will have information on:
 
-1. How to get the source code
-2. How the code is laid out
-3. How to set up the build system
-4. How to run a build
-5. How to contribute
+1. [How to get the source code](#get-source-code)
+2. [How the code is laid out](#code-structure)
+3. [How to build and run](#build)
+4. [How to set up the development environment](#dev-env)
+5. [How to contribute](#contribute)
 
-## How to get the source code
+## <a id="get-source-code"></a> How to get the source code
 
 You can easily get the source code by cloning the project into your machine (just needs git installed):
 ```
@@ -17,7 +17,38 @@ $ git clone https://github.com/keeps/roda.git
 
 But, if you plan to change the code and publish it back, you will need to first fork the repository into your on GitHub account and then clone it into your machine. To learn how to do it, please check this [GitHub article](https://help.github.com/articles/fork-a-repo).
 
-## How to contribute
+## <a id="code-structure"></a> How the code is laid out
+
+> This section is under construction
+> It will contain:
+> * Directory structure
+> * Single-project structure (maven, etc.)
+> ...
+
+<!-- TODO rcastro -->
+
+## <a id="build"></a> How to build and run
+
+> This section is under construction
+> It will contain:
+> * Pre-requisites
+> * Build commands
+> * Build outputs
+> * How to deploy and run
+
+<!-- TODO hsilva -->
+
+## <a id="dev-env"></a> How to set up the development environment
+
+> This section is under construction
+> It will contain:
+> * Pre-requisites (get source, eclipse, eclipse plugins as checkstyle and jboss tools, jboss, mysql, etc.)
+> * Configuration (configure eclipse plugins, import maven project, etc.)
+> * Code change and re-deploy procedure
+
+<!-- TODO rcastro -->
+
+## <a id="contribute"></a> How to contribute
 
 Here it will be defined the criteria for contributing to the project, including a checklist of things to go over before submitting a contribution. For example:
 * Has unit tests (that covers at least 80% of the code)
