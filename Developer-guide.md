@@ -50,13 +50,14 @@ But, if you plan to change the code and publish it back, you will need to first 
 
 ## <a id="contribute"></a> How to contribute
 
-Here it will be defined the criteria for contributing to the project, including a checklist of things to go over before submitting a contribution. For example:
-* Has unit tests (that covers at least 80% of the code)
-* Has documentation (at least 80% of public API)
-* Agrees to contributor license agreement, certifying that any contributed code is original work and that the copyright is turned over to the project
-
-Also, it will be explained how to submit the code:
-
-1. [Fork the RODA GitHub project](https://help.github.com/articles/fork-a-repo)
-2. Change the code and push into the forked project
-3. [Submit a pull request](https://help.github.com/articles/using-pull-requests)
+> This section is under construction
+> Here it will be defined the criteria for contributing to the project, including a checklist of things to go over before submitting a contribution. For example:
+> * Has unit tests (that covers at least 80% of the code)
+> * Has documentation (at least 80% of public API)
+> * Agrees to contributor license agreement, certifying that any contributed code is original work and that the copyright is turned over to the project
+> 
+> Also, it will be explained how to submit the code:
+> 
+> 1. [Fork the RODA GitHub project](https://help.github.com/articles/fork-a-repo)
+> 2. Change the code and push into the forked project
+> 3. [Submit a pull request](https://help.github.com/articles/using-pull-requests)
