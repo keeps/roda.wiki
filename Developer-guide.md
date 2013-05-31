@@ -11,8 +11,8 @@ This guide will have information on:
 ## <a id="get-source-code"></a> How to get the source code
 
 You can easily get the source code by cloning the project into your machine (just needs git installed):
-```
-$ git clone https://github.com/keeps/roda.git
+```bash
+$ git clone https://github.com/keeps/roda.git roda.git
 ```
 
 But, if you plan to change the code and publish it back, you will need to first fork the repository into your on GitHub account and then clone it into your machine. To learn how to do it, please check this [GitHub article](https://help.github.com/articles/fork-a-repo).
@@ -29,14 +29,23 @@ But, if you plan to change the code and publish it back, you will need to first 
 
 ## <a id="build"></a> How to build and run
 
-> This section is under construction
-> It will contain:
-> * Pre-requisites
-> * Build commands
-> * Build outputs
-> * How to deploy and run
+The prerequisites to build RODA are:
+ * Git client
+ * Apache Maven
+ * Apache Ant
+ * OpenJDK 6 JDK
 
-<!-- TODO hsilva -->
+To install all dependencies in Debian Linux distributions execute:
+```bash
+$ sudo apt-get install git maven ant openjdk-6-jdk
+```
+
+To compile, go to the RODA sources and execute the command:
+```bash
+$ mvn clean install -Pcreate-installer
+```
+
+After a successful compile, the installer will be available at `roda-installer/roda-installer.zip`
 
 ## <a id="dev-env"></a> How to set up the development environment
 
