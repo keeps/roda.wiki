@@ -45,7 +45,7 @@ To compile, go to the RODA sources and execute the command:
 $ mvn clean install -Pcreate-installer
 ```
 
-After a successful compile, the installer will be available at `roda-installer/roda-installer.zip`
+After a successful compile, the installer will be available at `roda-installer/roda-installer.zip`. To install, uncompress the archive and follow the instructions on the file install.txt that is inside.
 
 ## <a id="dev-env"></a> How to set up the development environment
 
