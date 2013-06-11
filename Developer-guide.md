@@ -15,7 +15,7 @@ You can easily get the source code by cloning the project into your machine (jus
 $ git clone https://github.com/keeps/roda.git roda.git
 ```
 
-But, if you plan to change the code and publish it back, you will need to first fork the repository into your on GitHub account and then clone it into your machine. To learn how to do it, please check this [GitHub article](https://help.github.com/articles/fork-a-repo).
+But, if you plan to change the code and publish it back, you will need to first fork the repository into your own GitHub account and then clone it into your machine. To learn how to do it, please check this [GitHub article](https://help.github.com/articles/fork-a-repo).
 
 ## <a id="code-structure"></a> How the code is laid out
 
