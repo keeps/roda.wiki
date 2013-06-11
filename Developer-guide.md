@@ -19,6 +19,8 @@ But, if you plan to change the code and publish it back, you will need to first 
 
 ## <a id="code-structure"></a> How the code is laid out
 
+RODA is, starting version 1.1.0, fully mavenized. Being a multi-module maven project, in the root *pom.xml* is declared all the important information to all modules in RODA, such as dependency management (version numbers are declared here and inherited by the sub-modules), maven repositories to be used, profiles available (e.g., RODA installer is created when the profile *create-installer* is used), etc.
+
 > This section is under construction
 > It will contain:
 > * Directory structure
