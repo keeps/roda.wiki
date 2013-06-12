@@ -37,7 +37,7 @@ The prerequisites to build RODA are:
  * Apache Ant
  * OpenJDK 6 JDK
 
-To install all dependencies in Debian Linux distributions execute:
+To install all dependencies in Debian or Debian based systems execute:
 ```bash
 $ sudo apt-get install git maven ant openjdk-6-jdk
 ```
