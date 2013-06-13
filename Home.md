@@ -4,4 +4,4 @@ In this wiki you can find:
 
 * [[Developer guide]]
 * [[Troubleshooting]]
-* [[Frequent-Asked-Questions]]
+* [[Frequent Asked Questions]]
