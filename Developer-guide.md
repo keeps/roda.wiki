@@ -65,8 +65,19 @@ After a successful compile, the installer will be available at `roda-installer/r
 ## <a id="dev-env"></a> How to set up the development environment
 
 ### Needed software/tools
-**NOTE:** This is not a restrictive list of software to be used for developing RODA as other software like IDEs can be used instead of the one suggested. 
+Besides the software needed to build RODA ([see the build section](#build)), you need:
+* Eclipse ([Download page](http://www.eclipse.org/downloads/))
+* Eclipse Maven Plugin ([Download & install instructions](http://www.eclipse.org/m2e/download/))
+
+**NOTE:** This is not a restrictive list of software to be used for developing RODA (as other software, like IDEs, can be used instead of the one suggested.) 
+
 ### Configuration
+1. Start Eclipse
+2. Select "File > Import". Then, select "Maven > Existing Maven Projects" and click "Next"
+3. In the "Root Directory", browse to RODA source code directory on your filesystem and select "Open"
+4. Optionally, you can add it to a "Working set"
+5. Click "Finish"
+
 ### How to re-deploy 
 
 > This section is under construction
