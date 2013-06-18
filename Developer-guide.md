@@ -3,10 +3,11 @@ This page is a placeholder for the developer guide, that is currently under cons
 This guide will have information on:
 
 1. [How to get the source code](#get-source-code)
-2. [How the code is laid out](#code-structure)
-3. [How to build and run](#build)
-4. [How to set up the development environment](#dev-env)
-5. [How to contribute](#contribute)
+2. [RODA build system (Apache Maven)](#roda-build-system)
+3. [How the code is laid out](#code-structure)
+4. [How to build and run](#build)
+5. [How to set up the development environment](#dev-env)
+6. [How to contribute](#contribute)
 
 ## <a id="get-source-code"></a> How to get the source code
 
@@ -17,15 +18,18 @@ $ git clone https://github.com/keeps/roda.git roda.git
 
 But, if you plan to change the code and publish it back, you will need to first fork the repository into your own GitHub account and then clone it into your machine. To learn how to do it, please check this [GitHub article](https://help.github.com/articles/fork-a-repo).
 
-## <a id="code-structure"></a> How the code is laid out
+## <a id="roda-build-system"></a> RODA build system (Apache Maven)
 
-RODA is, starting version 1.1.0, fully mavenized. Being a multi-module maven project, in the root **pom.xml** is declared all the important information to all modules in RODA, such as:
+Before the release of RODA source code in GitHub, RODA used Apache Ant as the build system. From now on (version 1.1.0), in order to simplify the build process (& dependency management), RODA is build using Apache Maven. 
+Being a multi-module maven project, in the root **pom.xml** is declared all the important information to all modules in RODA, such as:
 * Modules to be included in the build cycle
 * Maven repositories to be used
 * Dependency management (version numbers are declared here and inherited by the sub-modules)
 * Plugin management (version numbers are declared here and inherited by the sub-modules)
 * Profiles available (e.g., RODA installer is **ONLY** created when the profile **create-installer** is used, and if you are developing and you want to build RODA a little faster but with less optimizations you can also use the profile **dev**).
 * Etc.
+
+## <a id="code-structure"></a> How the code is laid out
 
 RODA directory structure is as follows:
 * **/code-style/** (checkstyle & Eclipse code formatter instructions)
@@ -59,6 +63,11 @@ $ mvn clean install -Pcreate-installer
 After a successful compile, the installer will be available at `roda-installer/roda-installer.zip`. To install, uncompress the archive and follow the instructions on the file INSTALL.txt that is inside.
 
 ## <a id="dev-env"></a> How to set up the development environment
+
+### Needed software/tools
+**NOTE:** This is not a restrictive list of software to be used for developing RODA as other software like IDEs can be used instead of the one suggested. 
+### Configuration
+### How to re-deploy 
 
 > This section is under construction
 > It will contain:
