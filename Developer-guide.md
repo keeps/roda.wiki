@@ -19,7 +19,24 @@ But, if you plan to change the code and publish it back, you will need to first 
 
 ## <a id="code-structure"></a> How the code is laid out
 
-RODA is, starting version 1.1.0, fully mavenized. Being a multi-module maven project, in the root *pom.xml* is declared all the important information to all modules in RODA, such as dependency management (version numbers are declared here and inherited by the sub-modules), maven repositories to be used, profiles available (e.g., RODA installer is created when the profile *create-installer* is used), etc.
+RODA is, starting version 1.1.0, fully mavenized. Being a multi-module maven project, in the root **pom.xml** is declared all the important information to all modules in RODA, such as:
+* Modules to be included in the build cycle
+* Maven repositories to be used
+* Dependency management (version numbers are declared here and inherited by the sub-modules)
+* Plugin management (version numbers are declared here and inherited by the sub-modules)
+* Profiles available (e.g., RODA installer is **ONLY** created when the profile **create-installer** is used, and if you are developing and you want to build RODA a little faster but with less optimizations you can also use the profile **dev**).
+* Etc.
+
+RODA directory structure is as follows:
+* **/code-style/** (checkstyle & Eclipse code formatter)
+* **/roda-client/** (client library of roda-core)
+* **/roda-common/** (common components)
+* **/roda-core/** (web-services & plugins (converters, description, ingest, and others))
+* **/roda-handle/** (Handle System capabilities)
+* **/roda-installer/** ()
+* **/roda-migrator/** (windows and linux web-services for migrations)
+* **/roda-ui/** (web user interface and RODA-in (SIP creator & uploader))
+* **pom.xml** (root Maven Project Object Model)
 
 > This section is under construction
 > It will contain:
