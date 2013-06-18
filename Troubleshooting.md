@@ -3,8 +3,8 @@
 Sometimes in logs, you will see errors like:
 
 ```
-/opt/roda/logs/roda-wui.log:pt.gov.dgarq.roda.core.common.RODAClientException: Error connecting to Login service - Too many open files
-/opt/roda/logs/roda-wui.log:Caused by: java.net.SocketException: Too many open files
+RODA_HOME/logs/roda-wui.log:pt.gov.dgarq.roda.core.common.RODAClientException: Error connecting to Login service - Too many open files
+RODA_HOME/logs/roda-wui.log:Caused by: java.net.SocketException: Too many open files
 ```
 
 This can happen when server has a lot of files deployed. To see how many files server has open, get the PID of the process, and then run lsof | grep <PID> | wc. On many computers, the default maximum number of files that one process could open is low (e.g. 1024). 
