@@ -28,23 +28,15 @@ RODA is, starting version 1.1.0, fully mavenized. Being a multi-module maven pro
 * Etc.
 
 RODA directory structure is as follows:
-* **/code-style/** (checkstyle & Eclipse code formatter)
+* **/code-style/** (checkstyle & Eclipse code formatter instructions)
 * **/roda-client/** (client library of roda-core)
 * **/roda-common/** (common components)
-* **/roda-core/** (web-services & plugins (converters, description, ingest, and others))
+* **/roda-core/** (core web-services & plugins (converters, description, ingest, & others))
 * **/roda-handle/** (Handle System capabilities)
-* **/roda-installer/** ()
+* **/roda-installer/** (component that knows how to build the installer)
 * **/roda-migrator/** (windows and linux web-services for migrations)
 * **/roda-ui/** (web user interface and RODA-in (SIP creator & uploader))
-* **pom.xml** (root Maven Project Object Model)
-
-> This section is under construction
-> It will contain:
-> * Directory structure
-> * Single-project structure (maven, etc.)
-> ...
-
-<!-- TODO rcastro -->
+* **pom.xml** (root Maven **Project Object Model**)
 
 ## <a id="build"></a> How to build and run
 
@@ -64,7 +56,7 @@ To compile, go to the RODA sources and execute the command:
 $ mvn clean install -Pcreate-installer
 ```
 
-After a successful compile, the installer will be available at `roda-installer/roda-installer.zip`. To install, uncompress the archive and follow the instructions on the file install.txt that is inside.
+After a successful compile, the installer will be available at `roda-installer/roda-installer.zip`. To install, uncompress the archive and follow the instructions on the file INSTALL.txt that is inside.
 
 ## <a id="dev-env"></a> How to set up the development environment
 
