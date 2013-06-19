@@ -80,10 +80,6 @@ Besides the software needed to build RODA ([see the build section](#build)), you
 
 ### How to re-deploy 
 
-> This section is under construction
-> It will contain:
-> * Pre-requisites (get source, eclipse, eclipse plugins as checkstyle and jboss tools, jboss, mysql, etc.)
-> * Configuration (configure eclipse plugins, import maven project, etc.)
 > * Code change and re-deploy procedure
 
 <!-- TODO rcastro -->
