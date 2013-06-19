@@ -21,8 +21,8 @@ But, if you plan to change the code and publish it back, you will need to first 
 ## <a id="roda-build-system"></a> RODA build system (Apache Maven)
 
 Before the release of RODA source code in GitHub, RODA used Apache Ant as the build system. From now on (version 1.1.0), in order to simplify the build process (& dependency management), RODA is build using Apache Maven. 
-Being a multi-module maven project, in the root **pom.xml** is declared all the important information to all modules in RODA, such as:
-* Modules to be included in the build cycle
+Being a multi-module Maven project, in the root **pom.xml** is declared all the important information to all modules in RODA, such as:
+* Modules to be included in the default build cycle
 * Maven repositories to be used
 * Dependency management (version numbers are declared here and inherited by the sub-modules)
 * Plugin management (version numbers are declared here and inherited by the sub-modules)
@@ -32,7 +32,7 @@ Being a multi-module maven project, in the root **pom.xml** is declared all the 
 ## <a id="code-structure"></a> How the code is laid out
 
 RODA directory structure is as follows:
-* **/code-style/** (checkstyle & Eclipse code formatter instructions)
+* **/code-style/** (checkstyle & Eclipse code formatter files)
 * **/roda-client/** (client library of roda-core)
 * **/roda-common/** (common components)
 * **/roda-core/** (core web-services & plugins (converters, description, ingest, & others))
