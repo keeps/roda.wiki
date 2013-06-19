@@ -32,15 +32,15 @@ Being a multi-module Maven project, in the root **pom.xml** is declared all the 
 ## <a id="code-structure"></a> How the code is laid out
 
 RODA directory structure is as follows:
-* **/code-style/** (checkstyle & Eclipse code formatter files)
-* **/roda-client/** (client library of roda-core)
-* **/roda-common/** (common components)
-* **/roda-core/** (core web-services & plugins (converters, description, ingest, & others))
-* **/roda-handle/** (Handle System capabilities)
-* **/roda-installer/** (component that knows how to build the installer)
-* **/roda-migrator/** (windows and linux web-services for file format migrations)
-* **/roda-ui/** (Web User Interface (WUI) and RODA-in (SIP creator & uploader))
-* **pom.xml** (root Maven **Project Object Model**)
+* **/code-style/** - checkstyle & Eclipse code formatter files
+* **/roda-client/** - client library of roda-core
+* **/roda-common/** - common components
+* **/roda-core/** - core web-services & plugins (converters, description, ingest, & others)
+* **/roda-handle/** - Handle System capabilities
+* **/roda-installer/** - component that knows how to build the installer
+* **/roda-migrator/** - Windows and Linux web-services for file format migrations
+* **/roda-ui/** - Web User Interface (WUI) and RODA-in (SIP creator & uploader)
+* **pom.xml** - root Maven Project Object Model
 
 ## <a id="build"></a> How to build and run
 
