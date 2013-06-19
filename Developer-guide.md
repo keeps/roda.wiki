@@ -38,8 +38,8 @@ RODA directory structure is as follows:
 * **/roda-core/** (core web-services & plugins (converters, description, ingest, & others))
 * **/roda-handle/** (Handle System capabilities)
 * **/roda-installer/** (component that knows how to build the installer)
-* **/roda-migrator/** (windows and linux web-services for migrations)
-* **/roda-ui/** (web user interface and RODA-in (SIP creator & uploader))
+* **/roda-migrator/** (windows and linux web-services for file format migrations)
+* **/roda-ui/** (Web User Interface (WUI) and RODA-in (SIP creator & uploader))
 * **pom.xml** (root Maven **Project Object Model**)
 
 ## <a id="build"></a> How to build and run
@@ -66,12 +66,12 @@ After a successful compile, the installer will be available at `roda-installer/r
 
 ### Needed software/tools
 Besides the software needed to build RODA ([see the build section](#build)), you need:
-* Eclipse ([Download page](http://www.eclipse.org/downloads/))
+* Eclipse for Java ([Download page](http://www.eclipse.org/downloads/))
 * Eclipse Maven Plugin ([Download & install instructions](http://www.eclipse.org/m2e/download/))
 
 **NOTE:** This is not a restrictive list of software to be used for developing RODA (as other software, like IDEs, can be used instead of the one suggested.) 
 
-### Configuration
+### How to import the code in Eclipse
 1. Start Eclipse
 2. Select "File > Import". Then, select "Maven > Existing Maven Projects" and click "Next"
 3. In the "Root Directory", browse to RODA source code directory on your filesystem and select "Open"
