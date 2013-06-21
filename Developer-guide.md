@@ -1,5 +1,3 @@
-This page is a placeholder for the developer guide, that is currently under construction.
-
 This guide will have information on:
 
 1. [How to get the source code](#get-source-code)
