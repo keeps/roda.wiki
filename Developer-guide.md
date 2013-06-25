@@ -18,8 +18,7 @@ If you plan to contribute to RODA, you will need to first fork the repository in
 
 ## <a id="roda-build-system"></a> RODA build system (Apache Maven)
 
-Before the release of RODA source code in GitHub, RODA used Apache Ant as the build system. From now on (version 1.1.0), in order to simplify the build process (& dependency management), RODA is build using Apache Maven. 
-Being a multi-module Maven project, in the root **pom.xml** is declared all the important information to all modules in RODA, such as:
+RODA uses [Apache Maven](http://maven.apache.org/) build system. Being a multi-module Maven project, in the root **pom.xml** is declared all the important information to all modules in RODA, such as:
 * Modules to be included in the default build cycle
 * Maven repositories to be used
 * Dependency management (version numbers are declared here and inherited by the sub-modules)
@@ -29,15 +28,31 @@ Being a multi-module Maven project, in the root **pom.xml** is declared all the 
 
 ## <a id="code-structure"></a> How the code is laid out
 
-RODA directory structure is as follows:
-* **/code-style/** - checkstyle & Eclipse code formatter files
-* **/roda-client/** - client library of roda-core
-* **/roda-common/** - common components
-* **/roda-core/** - core web-services & plugins (converters, description, ingest, & others)
-* **/roda-handle/** - Handle System capabilities
-* **/roda-installer/** - component that knows how to build the installer
-* **/roda-migrator/** - Windows and Linux web-services for file format migrations
-* **/roda-ui/** - Web User Interface (WUI) and RODA-in (SIP creator & uploader)
+RODA core is structured as follows:
+* **code-style** - checkstyle & Eclipse code formatter files
+* **roda-common** - this module contains common components used by other projects
+* **roda-core/** - this module contains core web-services, core plugins, fedora client utility and RODA authentication & authorization filter for fedora web application
+  * **roda-core-services** - this project is the core application (web-services)
+  * **roda-plugins** - this module contains core plugins sub-divided in sub-modules (converters, description, ingest & others)
+  * **roda-plugins/converters** - this module contains roda core migration plugins 
+  * **roda-plugins/description** - this module contains roda core description objects manipulation plugins 
+  * **roda-plugins/ingest** - this module contains roda core ingest task plugins 
+  * **roda-plugins/maintenance** - this module contains roda core maintenance plugins (automatic reject SIPs, etc)
+  * **roda-plugins/statistics** - this module contains roda core statistical data gatherer plugin 
+  * **roda-plugins/misc** - this module contains roda core miscellaneous plugins 
+  * **fedora-client-utility** - this module contains Fedora client library used by RODA core to connect to Fedora Commons.
+  * **roda-fedora-security** - this module contains a servlet filter for Fedora Commons web application that does authentication and authorization of users based on RODA's user/group/roles.
+* **roda-client** - this project is the core web-services client library
+* **roda-ui/** - this module contains user interface components Web User Interface (WUI) and RODA-in (SIP creator & uploader)
+  * **roda-wui** - this project is the Web User Interface (WUI) web application
+  * **roda-in** - this project is a desktop application for creating SIPs and submit them to RODA core 
+  * **roda-in-installer** - this project is a web application that packages *roda-in* application and alows producers to download it for several platforms
+* **roda-migrator/** - this module contains file-format migration components 
+  * **roda-migrator-services** - this project contains GNU/Linux file-format migration web-services web application
+  * **roda-migrator-win** - this project contains Windows file-format migration web-services web application
+  * **roda-migrator-client** - this project contains migration web-services client library
+* **roda-handle** - this project is a RODA implementation of Handle System server
+* **roda-installer** - this project is the RODA installer (it produces RODA installer package)
 * **pom.xml** - root Maven Project Object Model
 
 ## <a id="build"></a> How to build and run
