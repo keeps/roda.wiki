@@ -1,5 +1,5 @@
 To translate RODA to a new language one needs get the source files (as explained in...) and add new message files for the new language.
-The message files containing localizable texts are listed bellow, separated by project.
+The existing message files containing localizable texts are listed bellow, separated by project.
  
 * RODA-WUI (roda-ui/roda-wui)
   * src/main/resources/config/i18n/server/*.properties
@@ -14,9 +14,9 @@ The message files containing localizable texts are listed bellow, separated by p
   * src/main/resources/pt/gov/dgarq/roda/core/ingest/messages.properties
 
 * RODA-PLUGINS (roda-core/roda-plugins)
-ingest/Messages/src/main/resources/pt/gov/dgarq/roda/plugins/ingest/messages.properties
-ingest/CheckSIPCoherenceTaskPlugin/src/main/resources/pt/gov/dgarq/roda/plugins/ingest/CheckSIPCoherenceTaskPlugin_messages.properties
-ingest/IngestNotificationPlugin/src/main/resources/pt/gov/dgarq/roda/plugins/ingest/IngestNotificationPlugin_messages.properties
+  * ingest/Messages/src/main/resources/pt/gov/dgarq/roda/plugins/ingest/messages.properties
+  * ingest/CheckSIPCoherenceTaskPlugin/src/main/resources/pt/gov/dgarq/roda/plugins/ingest/CheckSIPCoherenceTaskPlugin_messages.properties
+  * ingest/IngestNotificationPlugin/src/main/resources/pt/gov/dgarq/roda/plugins/ingest/IngestNotificationPlugin_messages.properties
 
-RODA-COMMON-METADATA
-./roda-common/roda-common-metadata/src/main/resources/pt/gov/dgarq/roda/core/metadata/messages.properties
+* RODA-COMMON-METADATA (roda-common/roda-common-metadata)
+  * src/main/resources/pt/gov/dgarq/roda/core/metadata/messages.properties
