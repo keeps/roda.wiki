@@ -7,12 +7,11 @@ The message files containing localizable texts are listed bellow, separated by p
   * src/main/resources/pt/gov/dgarq/roda/wui/common/fileupload/client/FileUploadConstants.properties
   * src/main/resources/pt/gov/dgarq/roda/disseminators/common/loading/client/LoadingConstants.properties
 
-RODA-IN
-./roda-ui/roda-in/src/main/resources/messages_pt_PT.properties
-./roda-ui/roda-in/src/main/resources/messages_en.properties
+* RODA-IN (roda-ui/roda-in)
+  * src/main/resources/messages_*.properties
 
-RODA-CORE-SERVICES
-./roda-core/roda-core-services/src/main/resources/pt/gov/dgarq/roda/core/ingest/messages.properties
+* RODA-CORE-SERVICES (roda-core/roda-core-services)
+  * src/main/resources/pt/gov/dgarq/roda/core/ingest/messages.properties
 
 RODA-PLUGINS
 ./roda-core/roda-plugins/ingest/Messages/src/main/resources/pt/gov/dgarq/roda/plugins/ingest/messages.properties
