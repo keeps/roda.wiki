@@ -21,10 +21,11 @@ The existing message files containing localizable texts are listed bellow, separ
 * RODA-COMMON-METADATA (roda-common/roda-common-metadata)
   * src/main/resources/pt/gov/dgarq/roda/core/metadata/messages.properties
 
-# Add a new language
+## Add a new language
 
-To add a new language (French, for example) to RODA-IN, one needs create a new text file  **src/main/resources/messages_fr.properties** or copy one of the existing ones in the same directory (like messages_en.properties) and replace the English sentences and words by the French versions.
-Extract from **src/main/resources/messages_en.properties** 
+To add a new language (French, for example) to RODA-IN, one needs create a new text file  **src/main/resources/messages_fr.properties** or copy one of the existing ones in the same directory (like messages_en.properties) and replace the English sentences and words by the French versions, like this following example.
+
+Extract from English version of **src/main/resources/messages_en.properties** 
 ````
 ...
 MainPanel.action.UPDATE=Update plan
@@ -32,7 +33,7 @@ MainPanel.action.CREATE_SIP=Create
 MainPanel.error.CREATE_SIP=An error occurred while creating package: %1$s
 ...
 ````
-Extract from **src/main/resources/messages_fr.properties** 
+Extract from French version **src/main/resources/messages_fr.properties** 
 ````
 ...
 MainPanel.action.UPDATE=Actualiser le plan
