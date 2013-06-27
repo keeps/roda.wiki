@@ -13,10 +13,10 @@ The message files containing localizable texts are listed bellow, separated by p
 * RODA-CORE-SERVICES (roda-core/roda-core-services)
   * src/main/resources/pt/gov/dgarq/roda/core/ingest/messages.properties
 
-RODA-PLUGINS
-./roda-core/roda-plugins/ingest/Messages/src/main/resources/pt/gov/dgarq/roda/plugins/ingest/messages.properties
-./roda-core/roda-plugins/ingest/CheckSIPCoherenceTaskPlugin/src/main/resources/pt/gov/dgarq/roda/plugins/ingest/CheckSIPCoherenceTaskPlugin_messages.properties
-./roda-core/roda-plugins/ingest/IngestNotificationPlugin/src/main/resources/pt/gov/dgarq/roda/plugins/ingest/IngestNotificationPlugin_messages.properties
+* RODA-PLUGINS (roda-core/roda-plugins)
+ingest/Messages/src/main/resources/pt/gov/dgarq/roda/plugins/ingest/messages.properties
+ingest/CheckSIPCoherenceTaskPlugin/src/main/resources/pt/gov/dgarq/roda/plugins/ingest/CheckSIPCoherenceTaskPlugin_messages.properties
+ingest/IngestNotificationPlugin/src/main/resources/pt/gov/dgarq/roda/plugins/ingest/IngestNotificationPlugin_messages.properties
 
 RODA-COMMON-METADATA
 ./roda-common/roda-common-metadata/src/main/resources/pt/gov/dgarq/roda/core/metadata/messages.properties
