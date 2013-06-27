@@ -21,13 +21,22 @@ The existing message files containing localizable texts are listed bellow, separ
 * RODA-COMMON-METADATA (roda-common/roda-common-metadata)
   * src/main/resources/pt/gov/dgarq/roda/core/metadata/messages.properties
 
-Add a new language
+# Add a new language
 
-To add a new language (French, for example) to RODA-IN, one needs create a new text file  **src/main/resources/messages_fr.properties** or copy one of the existing ones in the same directory (like messages_en.properties) and edit the file
-``
-MainFrame.TITLE=RODA-in %1$s
-dasd`dasdas`
-MainFrame.OUTDATED = <html><p><strong>RODA-in is outdated!</strong></p> <p>Download version %1$s at <br><a href="%2$s">%2$s</a></p>
-
-MainPanel.status.DEFAULT=RODA SIP Creator
-``
+To add a new language (French, for example) to RODA-IN, one needs create a new text file  **src/main/resources/messages_fr.properties** or copy one of the existing ones in the same directory (like messages_en.properties) and replace the English sentences and words by the French versions.
+Extract from **src/main/resources/messages_en.properties** 
+````
+...
+MainPanel.action.UPDATE=Update plan
+MainPanel.action.CREATE_SIP=Create
+MainPanel.error.CREATE_SIP=An error occurred while creating package: %1$s
+...
+````
+Extract from **src/main/resources/messages_fr.properties** 
+````
+...
+MainPanel.action.UPDATE=Actualiser le plan
+MainPanel.action.CREATE_SIP=Créer
+MainPanel.error.CREATE_SIP=Une erreur s'est produite lors de la création de package: %1$s
+...
+````
