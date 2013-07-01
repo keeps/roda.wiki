@@ -95,18 +95,13 @@ Besides the software needed to build RODA ([see the build section](#build)), you
 
 > * Code change and re-deploy procedure
 
-<!-- TODO rcastro -->
-
 ## <a id="contribute"></a> How to contribute
 
-> This section is under construction
-> Here it will be defined the criteria for contributing to the project, including a checklist of things to go over before submitting a contribution. For example:
-> * Has unit tests (that covers at least 80% of the code)
-> * Has documentation (at least 80% of public API)
-> * Agrees to contributor license agreement, certifying that any contributed code is original work and that the copyright is turned over to the project
-> 
-> Also, it will be explained how to submit the code:
-> 
-> 1. [Fork the RODA GitHub project](https://help.github.com/articles/fork-a-repo)
-> 2. Change the code and push into the forked project
-> 3. [Submit a pull request](https://help.github.com/articles/using-pull-requests)
+1. [Fork the RODA GitHub project](https://help.github.com/articles/fork-a-repo)
+2. Change the code and push into the forked project
+3. [Submit a pull request](https://help.github.com/articles/using-pull-requests)
+
+To increase the changes of you code being accepted and merged into RODA source here's a checklist of things to go over before submitting a contribution. For example:
+* Has unit tests (that covers at least 80% of the code)
+* Has documentation (at least 80% of public API)
+* Agrees to contributor license agreement, certifying that any contributed code is original work and that the copyright is turned over to the project
