@@ -82,6 +82,9 @@ Besides the software needed to build RODA ([see the build section](#build)), you
 * Eclipse for Java ([Download page](http://www.eclipse.org/downloads/))
 * Eclipse Maven Plugin ([Download & install instructions](http://www.eclipse.org/m2e/download/))
 
+Optionally you may install the following tools:
+* Google Plugin for Eclipse ([Download & install instructions](https://developers.google.com/eclipse/docs/getting_started)) is usefull to develop and test graphical user interface developments.
+
 **NOTE:** This is not a restrictive list of software to be used for developing RODA (as other software, like IDEs, can be used instead of the one suggested.) 
 
 ### How to import the code in Eclipse
@@ -90,10 +93,6 @@ Besides the software needed to build RODA ([see the build section](#build)), you
 3. In the "Root Directory", browse to RODA source code directory on your filesystem and select "Open"
 4. Optionally, you can add it to a "Working set"
 5. Click "Finish"
-
-### How to re-deploy 
-
-> * Code change and re-deploy procedure
 
 ## <a id="contribute"></a> How to contribute
 
