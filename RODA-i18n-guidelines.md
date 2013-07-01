@@ -23,7 +23,7 @@ The existing message files containing localizable texts are listed bellow, separ
 
 ## Add a new language
 
-To add a new language (French, for example) to RODA-IN, one needs create a new text file  **src/main/resources/messages_fr.properties** or copy one of the existing ones in the same directory (like messages_en.properties) and replace the English sentences and words by the French versions, like this following example.
+To add a new language (French, for example) to RODA-IN, one needs create a new text file  **src/main/resources/messages_fr.properties** or copy one of the existing ones in the same directory (like messages_en.properties) and replace the English sentences and words by the French versions, like in the following example.
 
 Extract from English version of **src/main/resources/messages_en.properties** 
 ````
