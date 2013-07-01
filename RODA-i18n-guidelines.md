@@ -41,3 +41,18 @@ MainPanel.action.CREATE_SIP=Créer
 MainPanel.error.CREATE_SIP=Une erreur s'est produite lors de la création de package: %1$s
 ...
 ````
+
+
+Tarefa 2: Internacionalização: passos: 1) Adicionar o novo idioma ao XXX.gwt.xml (GWT module). 2) falta dizer que é preciso editar o painel GUI do LanguageSwitcherPanel para adicionar uma nova flag (nota usar preferencialmente os flag icons do famfamfam). É preciso também adicionar a flag ao ImageBundle class. NOTA: Para mudar o idioma por omissão é preciso mudar uma meta-tag no index.html (ou main html).
+
+1. Edit file [src/main/resources/pt/gov/dgarq/roda/wui/main/Main.gwt.xml](https://github.com/keeps/roda/blob/master/roda-ui/roda-wui/src/main/resources/pt/gov/dgarq/roda/wui/main/Main.gwt.xml) and change it accordingly to the instructions in [GWT guide](https://developers.google.com/web-toolkit/doc/latest/DevGuideI18nLocale#LocaleModule).
+2. Download you flag icon from [famfamfam flags](http://www.famfamfam.com/lab/icons/flags/) and add in to folder [src/main/resources/config/i18n/client/flags](https://github.com/keeps/roda/tree/master/roda-ui/roda-wui/src/main/resources/config/i18n/client/flags).
+3. Edit file [src/main/java/config/i18n/client/flags/FlagsBundle.java](https://github.com/keeps/roda/blob/master/roda-ui/roda-wui/src/main/java/config/i18n/client/flags/FlagsBundle.java) and add the new ImageResource for the new flag image.
+```java
+public ImageResource fr();
+```
+4. Edit file [src/main/java/config/i18n/client/LanguageSwitcherPanel.java](https://github.com/keeps/roda/blob/master/roda-ui/roda-wui/src/main/java/config/i18n/client/LanguageSwitcherPanel.java) and add a line to the default constructor like this
+```java
+languages.put("fr", flags.fr().createImage());
+```
+5. Compile roda-wui and your're ready to go.
