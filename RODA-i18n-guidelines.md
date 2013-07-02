@@ -42,8 +42,7 @@ MainPanel.error.CREATE_SIP=Une erreur s'est produite lors de la création de pac
 ...
 ```
 
-## RODA-WUI
->Tarefa 2: Internacionalização: passos: 1) Adicionar o novo idioma ao XXX.gwt.xml (GWT module). 2) falta dizer que é preciso editar o painel GUI do LanguageSwitcherPanel para adicionar uma nova flag (nota usar preferencialmente os flag icons do famfamfam). É preciso também adicionar a flag ao ImageBundle class. NOTA: >Para mudar o idioma por omissão é preciso mudar uma meta-tag no index.html (ou main html).
+### RODA-WUI
 
 To add a new language (French, for example) to RODA-WUI, besides creating new message files like explained before, one needs to do the following steps for the new language icon to appear in the interface:
 
