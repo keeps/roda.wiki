@@ -1,4 +1,4 @@
-To translate RODA to a new language one needs get the source files (as explained in...) and add new message files for the new language.
+To translate RODA to a new language one needs get the source files (as explained in the [Developer guide](Developer-guide#wiki-get-source-code)) and add new message files for the new language.
 The existing message files containing localizable texts are listed bellow, separated by project.
  
 * RODA-WUI (roda-ui/roda-wui)
@@ -26,7 +26,7 @@ The existing message files containing localizable texts are listed bellow, separ
 To add a new language (French, for example) to RODA-IN, one needs create a new text file  **src/main/resources/messages_fr.properties** or copy one of the existing ones in the same directory (like messages_en.properties) and replace the English sentences and words by the French versions, like in the following example.
 
 Extract from English version of **src/main/resources/messages_en.properties** 
-````
+```properties
 ...
 MainPanel.action.UPDATE=Update plan
 MainPanel.action.CREATE_SIP=Create
@@ -34,7 +34,7 @@ MainPanel.error.CREATE_SIP=An error occurred while creating package: %1$s
 ...
 ```
 Extract from French version **src/main/resources/messages_fr.properties** 
-```
+```properties
 ...
 MainPanel.action.UPDATE=Actualiser le plan
 MainPanel.action.CREATE_SIP=Créer
