@@ -1,5 +1,6 @@
 Frequent questions that are asked by RODA users and their answers.
 
+**Have a question that is not here?** [Create an issue](https://github.com/keeps/roda/issues/new) and mark it with a "question" label.
 
 
 ### How to add a new language to the system?
@@ -31,4 +32,3 @@ For more information about the SCAPE Planning and Watch suite and its developmen
 
 http://www.slideshare.net/lfaria83/or2013-pw-lifecycle
  
-
