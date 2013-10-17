@@ -107,4 +107,4 @@ To increase the changes of you code being accepted and merged into RODA source h
 
 ### Translations
 
-If you would like to translate RODA to a new language please read [RODA internationalization guidelines](RODA-i18n-guidelines).
+If you would like to translate RODA to a new language please read [Internationalization guidelines](Internationalization-guidelines).
