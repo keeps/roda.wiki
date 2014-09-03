@@ -1,6 +1,6 @@
 This guide will have information on:
 
-1. [How to get the source code](#-How-to-get-the-source-code)
+1. [How to get the source code](#how-to-get-the-source-code)
 2. [RODA build system (Apache Maven)](#roda-build-system)
 3. [How the code is laid out](#code-structure)
 4. [How to build and run](#build)
