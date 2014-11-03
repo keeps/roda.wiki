@@ -1,3 +1,16 @@
+Now there is a new easier way to translate RODA to another language, with no need for technical skills, using Transifex. To check how to translate RODA using just source code please refer to the section "Translate using source code" below.
+
+# Translate using Transifex
+
+To start, go the site [https://www.transifex.com/projects/p/roda/](https://www.transifex.com/projects/p/roda/) and click the button **"Help translate RODA"**. 
+
+If you don't have an account create one or select one of the easy sign-up options. After log-in, add yourself to the RODA Community team and start translating RODA into one of the languages already being worked on. 
+
+If your language is not on the list, click the button "Request language" for us to evaluate adding this new language to RODA.
+
+
+# Translate using source code
+
 To translate RODA to a new language one needs get the source files (as explained in the [Developer guide](Developer-guide#wiki-get-source-code)) and add new message files for the new language.
 The existing message files containing localizable texts are listed bellow, separated by project.
  
