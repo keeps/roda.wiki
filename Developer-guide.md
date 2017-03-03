@@ -23,36 +23,29 @@ RODA uses [Apache Maven](http://maven.apache.org/) build system. Being a multi-m
 * Maven repositories to be used
 * Dependency management (version numbers are declared here and inherited by the sub-modules)
 * Plugin management (version numbers are declared here and inherited by the sub-modules)
-* Profiles available (e.g., RODA installer is **ONLY** created when the profile **create-installer** is used, and if you are developing and you want to build RODA a little faster but with less optimizations you can also use the profile **dev**).
+* Profiles available (There are a lot of usable profiles. One that only includes the core projects (**core**), other that includes user interface projects (**wui**) and some other ones that, for example, can include external plugins projects that can be integrated in RODA (**all**)).
 * Etc.
 
 ## <a id="code-structure"></a> How the code is laid out
 
 RODA core is structured as follows:
 * **code-style** - checkstyle & Eclipse code formatter files
-* **roda-common** - this module contains common components used by other projects
-* **roda-core/** - this module contains core web-services, core plugins, fedora client utility and RODA authentication & authorization filter for fedora web application
-  * **roda-core-services** - this project is the core application (web-services)
-  * **roda-plugins** - this module contains core plugins sub-divided in sub-modules (converters, description, ingest & others)
-  * **roda-plugins/converters** - this module contains roda core migration plugins 
-  * **roda-plugins/description** - this module contains roda core description objects manipulation plugins 
+* **roda-common/** - this module contains common components used by other projects
+  * **roda-common-data** - this module contains all RODA related model objects used in all other projects
+  * **roda-common-utils** - this module contains base utilities to be used by other projects
+* **roda-core/** - this module contains model, index and storage services & core plugins
+  * **common** - this module contains roda-core utilities
+  * **index** - this module contains all about indexing RODA entities
+  * **migration** - this module contains all about migrate RODA entities when changes occur
+  * **model** - this module contains all about using RODA entities like CRUD
+  * **roda-plugins** - this module contains core plugins sub-divided in sub-modules (characterization, reindex, ingest & others)
+  * **roda-plugins/characterization** - this module contains roda core description objects manipulation plugins 
   * **roda-plugins/ingest** - this module contains roda core ingest task plugins 
-  * **roda-plugins/maintenance** - this module contains roda core maintenance plugins (automatic reject SIPs, etc)
-  * **roda-plugins/statistics** - this module contains roda core statistical data gatherer plugin 
-  * **roda-plugins/misc** - this module contains roda core miscellaneous plugins 
-  * **fedora-client-utility** - this module contains Fedora client library used by RODA core to connect to Fedora Commons.
-  * **roda-fedora-security** - this module contains a servlet filter for Fedora Commons web application that does authentication and authorization of users based on RODA's user/group/roles.
-* **roda-client** - this project is the core web-services client library
-* **roda-ui/** - this module contains user interface components Web User Interface (WUI) and RODA-in (SIP creator & uploader)
-  * **roda-wui** - this project is the Web User Interface (WUI) web application
-  * **roda-in** - this project is a desktop application for creating SIPs and submit them to RODA core 
-  * **roda-in-installer** - this project is a web application that packages *roda-in* application and alows producers to download it for several platforms
-* **roda-migrator/** - this module contains file-format migration components 
-  * **roda-migrator-services** - this project contains GNU/Linux file-format migration web-services web application
-  * **roda-migrator-win** - this project contains Windows file-format migration web-services web application
-  * **roda-migrator-client** - this project contains migration web-services client library
-* **roda-handle** - this project is a RODA implementation of Handle System server
-* **roda-installer** - this project is the RODA installer (it produces RODA installer package)
+  * **roda-plugins/reindex** - this module contains index maintenance roda core plugins
+  * **roda-plugins/antivirus** - this module contains roda core plugins related to antivirus 
+  * **roda-plugins/base** - this module contains roda core miscellaneous plugins 
+  * **storage** - this module contains all about how to maintain RODA entities independently of the storage type used 
+* **roda-ui/roda-wui** - this project contains the Web User Interface (WUI) web application and the web-services REST. Basically the components to allow user to interact directly with RODA
 * **pom.xml** - root Maven Project Object Model
 
 ## <a id="build"></a> How to build and run
@@ -61,16 +54,20 @@ The prerequisites to build RODA are:
  * Git client
  * Apache Maven
  * Apache Ant
- * OpenJDK 6 JDK
+ * Oracle Java 8
 
 To install all dependencies in Debian based systems execute:
 ```bash
-$ sudo apt-get install git maven ant openjdk-6-jdk
+$ sudo add-apt-repository ppa:webupd8team/java
+$ sudo apt-get update
+$ sudo apt-get install oracle-java8-installer
+$ sudo apt-get install oracle-java8-set-default
+$ sudo apt-get install git maven ant
 ```
 
 To compile, go to the RODA sources and execute the command:
 ```bash
-$ mvn clean install -Pcreate-installer
+$ mvn clean install
 ```
 
 After a successful compile, the installer will be available at `roda-installer/roda-installer.zip`. To install, uncompress the archive and follow the instructions on the file INSTALL.txt that is inside.
@@ -108,3 +105,11 @@ To increase the changes of you code being accepted and merged into RODA source h
 ### Translations
 
 If you would like to translate RODA to a new language please read [Internationalization guidelines](Internationalization-guidelines).
+
+### External plugins
+
+To create new external plugins and import them to RODA it is necessary to:
+* Create a new Maven project that depends on roda-core and declare the plugin class qualified name on _pom.xml_ like, for example: [pom.xml](https://github.com/keeps/roda/blob/master/roda-core/roda-plugins/characterization/roda-plugin-characterization-droid/pom.xml)
+* The plugin class must extend **Plugin** interface and implement the necessary methods like, for example: [Droid plugin](https://github.com/keeps/roda/blob/master/roda-core/roda-plugins/characterization/roda-plugin-characterization-droid/src/main/java/org/roda/core/plugins/plugins/characterization/DroidPlugin.java)
+* After create the plugin, it is necessary to compile the new project to generate a jar file
+* That jar file should then be included under RODA base installation folder specifically in **config/plugins/**
