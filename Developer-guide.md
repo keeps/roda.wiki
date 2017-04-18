@@ -9,9 +9,9 @@ This guide will have information on:
 
 ## How to get the source code
 
-You can easily get the source code by cloning the project into your machine (just needs git installed):
+You can easily get the source code by cloning the project into your machine (just need git installed):
 ```bash
-$ git clone https://github.com/keeps/roda.git roda.git
+$ git clone https://github.com/keeps/roda.git
 ```
 
 If you plan to contribute to RODA, you will need to first fork the repository into your own GitHub account and then clone it into your machine. To learn how to do it, please check this [GitHub article](https://help.github.com/articles/fork-a-repo).
@@ -23,46 +23,45 @@ RODA uses [Apache Maven](http://maven.apache.org/) build system. Being a multi-m
 * Maven repositories to be used
 * Dependency management (version numbers are declared here and inherited by the sub-modules)
 * Plugin management (version numbers are declared here and inherited by the sub-modules)
-* Profiles available (There are a lot of usable profiles. One that only includes the core projects (**core**), other that includes user interface projects (**wui**) and some other ones that, for example, can include external plugins projects that can be integrated in RODA (**all**)).
+* Profiles available (There are a lot of usable profiles. One that only includes the core projects (**core**), other that includes user interface projects (**wui**), other that build RODA wui docker image (**wui,roda-wui-docker**), and some other ones that, for example, can include external plugins projects that can be integrated in RODA (**all**)).
 * Etc.
 
 ## <a id="code-structure"></a> How the code is laid out
 
-RODA core is structured as follows:
-* **code-style** - checkstyle & Eclipse code formatter files
-* **roda-common/** - this module contains common components used by other projects
-  * **roda-common-data** - this module contains all RODA related model objects used in all other projects
-  * **roda-common-utils** - this module contains base utilities to be used by other projects
-* **roda-core/** - this module contains model, index and storage services & core plugins
-  * **common** - this module contains roda-core utilities
-  * **index** - this module contains all about indexing RODA entities
-  * **migration** - this module contains all about migrate RODA entities when changes occur
-  * **model** - this module contains all about using RODA entities like CRUD
-  * **roda-plugins** - this module contains core plugins sub-divided in sub-modules (characterization, reindex, ingest & others)
-  * **roda-plugins/characterization** - this module contains roda core description objects manipulation plugins 
-  * **roda-plugins/ingest** - this module contains roda core ingest task plugins 
-  * **roda-plugins/reindex** - this module contains index maintenance roda core plugins
-  * **roda-plugins/antivirus** - this module contains roda core plugins related to antivirus 
-  * **roda-plugins/base** - this module contains roda core miscellaneous plugins 
-  * **storage** - this module contains all about how to maintain RODA entities independently of the storage type used 
-* **roda-ui/roda-wui** - this project contains the Web User Interface (WUI) web application and the web-services REST. Basically the components to allow user to interact directly with RODA
+RODA is structured as follows:
 * **pom.xml** - root Maven Project Object Model
+* **code-style** - checkstyle & Eclipse code formatter files
+* **roda-common/** - this module contains common components used by other modules/projects
+  * **roda-common-data** - this module contains all RODA related model objects used in all other modules/projects
+  * **roda-common-utils** - this module contains base utilities to be used by other modules/projects
+* **roda-core/**
+  * **roda-core** - this module contains model, index and storage services, with special attention to the following packages:
+    * **common** - this package contains roda-core related utilities
+    * **storage** - this package contains both a storage abstraction (inspired on OpenStack Swift) and some implementations (ATM a filesystem & Fedora 4 based implementation)
+    * **model** - this package contains all logic around RODA objects (e.g. CRUD operations, etc.), built on top of RODA storage abstraction
+    * **index** - this package contains all indexing logic for RODA model objects, working together with RODA model through Observable pattern
+    * **migration** - this package contains all migration logic (e.g. every time a change in a model object occurs a migration might be needed)
+  * **roda-core-tests** - this module contains tests and tests helpers for roda-core module. Besides that, this module can be added as dependency for other project that have, for example, plugins and ones wants to test them more easily
+  * **roda-plugins** - this module contains core plugins sub-divided in sub-modules (characterization, reindex, ingest & others)
+    * **base** - this module contains roda core miscellaneous plugins 
+    * **antivirus** - this module contains roda core plugins related to antivirus 
+    * **characterization** - this module contains roda core description objects manipulation plugins 
+    * **ingest** - this module contains roda core ingest task plugins 
+    * **reindex** - this module contains index maintenance roda core plugins
+* **roda-ui/roda-wui** - this module contains the Web User Interface (WUI) web application and the web-services REST. Basically the components to allow programmatic interaction with RODA.
 
 ## <a id="build"></a> How to build and run
 
 The prerequisites to build RODA are:
  * Git client
  * Apache Maven
- * Apache Ant
  * Oracle Java 8
 
 To install all dependencies in Debian based systems execute:
 ```bash
 $ sudo add-apt-repository ppa:webupd8team/java
 $ sudo apt-get update
-$ sudo apt-get install oracle-java8-installer
-$ sudo apt-get install oracle-java8-set-default
-$ sudo apt-get install git maven ant
+$ sudo apt-get install oracle-java8-installer oracle-java8-set-default git maven ant
 ```
 
 To compile, go to the RODA sources and execute the command:
@@ -70,7 +69,7 @@ To compile, go to the RODA sources and execute the command:
 $ mvn clean install
 ```
 
-After a successful compile, the installer will be available at `roda-installer/roda-installer.zip`. To install, uncompress the archive and follow the instructions on the file INSTALL.txt that is inside.
+After a successful compile, RODA web application will be available at `roda-ui/roda-wui/target/roda-wui-VERSION.war`. To deploy it, just put it inside your favourite servlet container (e.g. Apache Tomcat) and that is it.
 
 ## <a id="dev-env"></a> How to set up the development environment
 
@@ -108,8 +107,8 @@ If you would like to translate RODA to a new language please read [International
 
 ### External plugins
 
-To create new external plugins and import them to RODA it is necessary to:
-* Create a new Maven project that depends on roda-core and declare the plugin class qualified name on _pom.xml_ like, for example: [pom.xml](https://github.com/keeps/roda/blob/master/roda-core/roda-plugins/characterization/roda-plugin-characterization-droid/pom.xml)
-* The plugin class must extend **Plugin** interface and implement the necessary methods like, for example: [Droid plugin](https://github.com/keeps/roda/blob/master/roda-core/roda-plugins/characterization/roda-plugin-characterization-droid/src/main/java/org/roda/core/plugins/plugins/characterization/DroidPlugin.java)
-* After create the plugin, it is necessary to compile the new project to generate a jar file
-* That jar file should then be included under RODA base installation folder specifically in **config/plugins/**
+To create new plugins and use them to RODA it is necessary to:
+* Create a new Maven project that depends on roda-core and declare the plugin class qualified name in _pom.xml_ like, for example: [pom.xml](https://github.com/keeps/roda/blob/master/roda-core/roda-plugins/characterization/roda-plugin-characterization-droid/pom.xml)
+* The plugin class must extend **AbstractPlugin** class and implement the necessary methods like, for example: [Droid plugin](https://github.com/keeps/roda/blob/master/roda-core/roda-plugins/characterization/roda-plugin-characterization-droid/src/main/java/org/roda/core/plugins/plugins/characterization/DroidPlugin.java)
+* After creating the plugin, it is necessary to generate a jar file
+* That jar file should then be included under RODA base installation folder specifically in **config/plugins/PLUGIN_NAME/**
