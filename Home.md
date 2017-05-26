@@ -8,6 +8,7 @@ In this wiki you can find:
 
 * [[Developer guide]]
 * [[Internationalization guidelines]]
+* [[Installation instructions]]
 * [[Troubleshooting]]
 * [[Frequent Asked Questions]]
 * [[Risk assessment]]
