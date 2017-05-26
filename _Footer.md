@@ -9,7 +9,7 @@ Rua Rosalvo de Almeida, nº 5
 W www.keep.pt E info@keep.pt 
 ```
 
-**Commercial support**
+## Commercial support
 
 We’re committed to providing the highest standard of service that empowers you to succeed in preserving your digital assets, on premises, in the cloud or anywhere in between. 
 
