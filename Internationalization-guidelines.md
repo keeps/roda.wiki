@@ -18,7 +18,7 @@ The existing message files containing localizable texts are listed below on RODA
 * src/main/resources/config/i18n/client/*.properties
 * src/main/resources/config/theme/*.html (these files, depending on the locale, may have a suffix in name like _Welcome_pt_PT.html_)
 
-When changing client properties, it is necessary to recompile the project to update them.
+When changing client properties, it is necessary to [recompile the project](https://github.com/keeps/roda/wiki/Developer-guide#build) to update them.
 
 ## Add a new language
 
@@ -47,4 +47,4 @@ To add a new language (French, for example) to RODA-WUI, besides creating new me
 
 1. Edit file [src/main/java/org/roda/wui/RodaWUI.gwt.xml](https://github.com/keeps/roda/blob/master/roda-ui/roda-wui/src/main/java/org/roda/wui/RodaWUI.gwt.xml) and change it accordingly to the instructions in [GWT guide](https://developers.google.com/web-toolkit/doc/latest/DevGuideI18nLocale#LocaleModule).
 
-2. Compile roda-wui and you are ready to go.
+2. [Recompile the project](https://github.com/keeps/roda/wiki/Developer-guide#build) and you are ready to go.
