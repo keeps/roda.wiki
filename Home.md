@@ -7,6 +7,7 @@ This page links to an assortment of **technical information pages** that will he
 In this wiki you can find:
 
 * [[Developer guide]]
+* [[Installation for production use]]
 * [[Internationalization guidelines]]
 * [[Troubleshooting]]
 * [[Frequent Asked Questions]]
