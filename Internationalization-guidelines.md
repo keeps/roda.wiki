@@ -16,7 +16,7 @@ The existing message files containing localizable texts are listed below on RODA
  
 * src/main/resources/config/i18n/*.properties
 * src/main/resources/config/i18n/client/*.properties
-* src/main/resources/config/theme/*.html (this files, depending on the locale, may have a suffix in name like _Welcome_pt_PT.html_)
+* src/main/resources/config/theme/*.html (these files, depending on the locale, may have a suffix in name like _Welcome_pt_PT.html_)
 
 When changing client properties, it is necessary to recompile the project to update them.
 
