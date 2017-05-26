@@ -1,1 +1,0 @@
-I'm a developer, how do I start?
