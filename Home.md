@@ -7,7 +7,6 @@ This page links to an assortment of **technical information pages** that will he
 In this wiki you can find:
 
 * [[Developer guide]]
-* [Install RODA in Production Mode](INSTALL.md)
 * [[Internationalization guidelines]]
 * [[Troubleshooting]]
 * [[Frequent Asked Questions]]
