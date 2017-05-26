@@ -66,7 +66,7 @@ $ sudo apt-get install oracle-java8-installer oracle-java8-set-default git maven
 
 To compile, go to the RODA sources and execute the command:
 ```bash
-$ mvn clean install
+$ mvn clean package
 ```
 
 After a successful compile, RODA web application will be available at `roda-ui/roda-wui/target/roda-wui-VERSION.war`. To deploy it, just put it inside your favourite servlet container (e.g. Apache Tomcat) and that is it.
