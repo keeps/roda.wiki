@@ -12,4 +12,5 @@ In this wiki you can find:
 * [[Developer guide]]
 * [[Troubleshooting]]
 * [[Frequent Asked Questions]]
+* [[Supported file formats]]
 * [[Internationalization guidelines]]
