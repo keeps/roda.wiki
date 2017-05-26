@@ -7,6 +7,6 @@ In this wiki you can find:
 * [[Developer guide]]
 * [[Troubleshooting]]
 * [[Frequent Asked Questions]]
-* [[Preservation risks]]
+* [[Risk assessment]]
 * [[Supported file formats]]
 * [[Internationalization guidelines]]
