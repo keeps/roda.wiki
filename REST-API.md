@@ -2,4 +2,4 @@ RODA is completely controlled via a REST API. This is great to develop external 
 
 ## Developing 3rd party integrations
 
-If you are interested in developing an integration with RODA via the REST API, please contact the product team for further information by leaving a question or a comment on https://github.com/keeps/roda/issues 
+If you are interested in developing an integration with RODA via the REST API, please contact the product team for further information by leaving a question or a comment on https://github.com/keeps/roda/issues.
