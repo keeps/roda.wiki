@@ -1,6 +1,6 @@
 RODA is a **complete digital repository solution** that delivers functionality for all the main functional units of the OAIS reference model. RODA is capable of ingesting, managing and providing access to the various types of digital content produced by large corporations or public bodies. RODA is based on open-source technologies and is supported by existing standards such as the Open Archival Information System (OAIS), Metadata Encoding and Transmission Standard (METS), Encoded Archival Description (EAD), Dublin Core (DC) and PREMIS (Preservation Metadata).
 
-## RODA's technical information
+## Developers and Implements - welcome home
 
 This page links to an assortment of **technical information pages** that will help developers and implementers to adapt this product to their particular needs.
 
