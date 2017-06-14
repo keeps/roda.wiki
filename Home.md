@@ -11,7 +11,7 @@ Among others articles, in this series of documentation you will find information
 
 - [Overview](Overview.md)
 - Usage
-	- [Quick start](/keeps/roda/tree/master/documentation/Quickstart.md)
+	- [Quick start](https://github.com/keeps/roda/blob/master/documentation/Overview.md)
 	- [Advanced search](Advanced_Search.md)
 	- [Pre-ingest](Pre_Ingest.md)
 	- [Risk assessment](Risk_Assessment.md)
