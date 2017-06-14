@@ -11,25 +11,27 @@ Among others articles, in this series of documentation you will find information
 
 - [Overview](/keeps/roda/blob/master/documentation/Overview.md)
 - Usage
-	- [Quick start](/keeps/roda/blob/master/documentation/Overview.md)
-	- [Advanced search](Advanced_Search.md)
-	- [Pre-ingest](Pre_Ingest.md)
-	- [Risk assessment](Risk_Assessment.md)
-	- [Format normalization policy](Format_Normalization_Policy.md)
+	- [Quick start](/keeps/roda/blob/master/documentation/Quickstart.md)
+	- [Advanced search](/keeps/roda/blob/master/documentation/Advanced_Search.md)
+	- [Pre-ingest](/keeps/roda/blob/master/documentation/Pre_Ingest.md)
+	- [Risk assessment](/keeps/roda/blob/master/documentation/Risk_Assessment.md)
+	- [Format normalization policy](/keeps/roda/blob/master/documentation/Format_Normalization_Policy.md)
 - Support
-	- [Community support](Community_Support.md)	
-	- [Professional support](Professional_Support.md)
+	- [Community support](/keeps/roda/blob/master/documentation/Community_Support.md)	
+	- [Professional support](/keeps/roda/blob/master/documentation/Professional_Support.md)
 - Installation
-	- [Demo](Installation_Testing_Environments.md)
-	- [Production](Installation_Production_Environments.md)
+	- [Demo](/keeps/roda/blob/master/documentation/Installation_Testing_Environments.md)
+	- [Production](/keeps/roda/blob/master/documentation/Installation_Production_Environments.md)
 - Configuration
-	- [Statistics](Statistics.md)
-	- [Metadata formats](Metadata_Formats.md)
-	- [Central Authentication Service (CAS)](Central_Authentication_Service.md)
+	- [Statistics](/keeps/roda/blob/master/documentation/Statistics.md)
+	- [Metadata formats](/keeps/roda/blob/master/documentation/Metadata_Formats.md)
+	- [Central Authentication Service (CAS)](/keeps/roda/blob/master/documentation/Central_Authentication_Service.md)
 - Contributing
-	- [Developers guide](Developers_Guide.md)
-	- [Translation guide](Translation_Guide.md)
-	- [Documentation guide](Documentation_Guide.md)
-- [Troubleshooting](Troubleshooting.md)
-- [Acknowledgements](Acknowledgements.md)
-- [License](License.md)
+	- [Developers guide](/keeps/roda/blob/master/documentation/Developers_Guide.md)
+	- [Translation guide](/keeps/roda/blob/master/documentation/Translation_Guide.md)
+	- [Documentation guide](/keeps/roda/blob/master/documentation/Documentation_Guide.md)
+- [Troubleshooting](/keeps/roda/blob/master/documentation/Troubleshooting.md)
+- [Acknowledgements](/keeps/roda/blob/master/documentation/Acknowledgements.md)
+- [License](/keeps/roda/blob/master/documentation/License.md)
+
+For more update documentation, please visit the [documentation](/keeps/roda/blob/master/documentation/) folder.
