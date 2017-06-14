@@ -34,4 +34,4 @@ Among others articles, in this series of documentation you will find information
 - [Acknowledgements](/keeps/roda/blob/master/documentation/Acknowledgements.md)
 - [License](/keeps/roda/blob/master/documentation/License.md)
 
-For more update documentation, please visit the [documentation](/keeps/roda/blob/master/documentation/) folder.
+For updated technical documentation, please visit the [documentation](/keeps/roda/blob/master/documentation/) folder on GitHub.
