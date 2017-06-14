@@ -1,1 +1,0 @@
-For installation instructions, please refer to the [INSTALL.md](https://github.com/keeps/roda/blob/master/INSTALL.md) on file conveniently placed at root of the source code.
