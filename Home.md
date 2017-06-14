@@ -9,9 +9,9 @@ This page links to an assortment of **technical information articles** that will
 
 Among others articles, in this series of documentation you will find information on:
 
-- [Overview](Overview.md)
+- [Overview](/keeps/roda/blob/master/documentation/Overview.md)
 - Usage
-	- [Quick start](https://github.com/keeps/roda/blob/master/documentation/Overview.md)
+	- [Quick start](/keeps/roda/blob/master/documentation/Overview.md)
 	- [Advanced search](Advanced_Search.md)
 	- [Pre-ingest](Pre_Ingest.md)
 	- [Risk assessment](Risk_Assessment.md)
